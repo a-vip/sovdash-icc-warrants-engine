@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "court": "International Criminal Court (ICC)",
-  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "updatedAt": "2026-12-16T10:51:25.269Z",
   "warrants": [
     {
       "id": "icc-netanyahu",
@@ -19,7 +19,10 @@
       "warrantDate": "2024-11-21",
       "charges": "War crimes (starvation as a method of warfare; intentionally directing an attack against the civilian population) and crimes against humanity (murder, persecution, and other inhumane acts) under Rome Statute Arts. 7 & 8.",
       "iccUrl": "https://www.icc-cpi.int/defendant/netanyahu",
-      "terms": ["benjamin netanyahu", "netanyahu"]
+      "terms": [
+        "benjamin netanyahu",
+        "netanyahu"
+      ]
     },
     {
       "id": "icc-gallant",
@@ -37,7 +40,10 @@
       "warrantDate": "2024-11-21",
       "charges": "War crimes (starvation as a method of warfare; intentionally directing attacks against civilians) and crimes against humanity under Rome Statute Arts. 7 & 8.",
       "iccUrl": "https://www.icc-cpi.int/defendant/gallant",
-      "terms": ["yoav gallant", "gallant"]
+      "terms": [
+        "yoav gallant",
+        "gallant"
+      ]
     },
     {
       "id": "icc-putin",
@@ -47,7 +53,7 @@
       "role": "President of the Russian Federation",
       "country": "Russia",
       "baselineLocation": "Moscow, Russia",
-      "lat": 55.7520,
+      "lat": 55.752,
       "lon": 37.6175,
       "warrantStatus": "Active Arrest Warrant Issued",
       "caseNumber": "ICC-01/22",
@@ -55,7 +61,10 @@
       "warrantDate": "2023-03-17",
       "charges": "War crimes of unlawful deportation and unlawful transfer of children from occupied areas of Ukraine to the Russian Federation under Rome Statute Art. 8(2)(a)(vii) & 8(2)(b)(viii).",
       "iccUrl": "https://www.icc-cpi.int/defendant/vladimir-vladimirovich-putin",
-      "terms": ["vladimir putin", "putin"]
+      "terms": [
+        "vladimir putin",
+        "putin"
+      ]
     },
     {
       "id": "icc-lvova-belova",
@@ -73,7 +82,9 @@
       "warrantDate": "2023-03-17",
       "charges": "War crimes of unlawful deportation and unlawful transfer of population (children) from occupied areas of Ukraine under Rome Statute Art. 8(2)(a)(vii) & 8(2)(b)(viii).",
       "iccUrl": "https://www.icc-cpi.int/defendant/maria-alekseyevna-lvova-belova",
-      "terms": ["lvova-belova"]
+      "terms": [
+        "lvova-belova"
+      ]
     },
     {
       "id": "icc-shoigu",
@@ -83,15 +94,18 @@
       "role": "Secretary of the Security Council / Fmr. Defense Minister (Russia)",
       "country": "Russia",
       "baselineLocation": "Moscow, Russia",
-      "lat": 55.7510,
-      "lon": 37.6150,
+      "lat": 55.751,
+      "lon": 37.615,
       "warrantStatus": "Active Arrest Warrant Issued",
       "caseNumber": "ICC-01/22",
       "situation": "Situation in Ukraine",
       "warrantDate": "2024-06-25",
       "charges": "War crimes (directing attacks at civilian objects; excessive incidental harm to civilians) and crimes against humanity (inhumane acts) relating to missile strikes on Ukrainian electric infrastructure.",
       "iccUrl": "https://www.icc-cpi.int/situations/ukraine",
-      "terms": ["sergei shoigu", "shoigu"]
+      "terms": [
+        "sergei shoigu",
+        "shoigu"
+      ]
     },
     {
       "id": "icc-gerasimov",
@@ -101,15 +115,18 @@
       "role": "Chief of the General Staff of the Armed Forces (Russia)",
       "country": "Russia",
       "baselineLocation": "Moscow, Russia",
-      "lat": 55.7500,
-      "lon": 37.6000,
+      "lat": 55.75,
+      "lon": 37.6,
       "warrantStatus": "Active Arrest Warrant Issued",
       "caseNumber": "ICC-01/22",
       "situation": "Situation in Ukraine",
       "warrantDate": "2024-06-25",
       "charges": "War crimes (directing attacks at civilian objects; excessive incidental civilian harm) and crimes against humanity (inhumane acts) for systemic strikes against civilian power infrastructure.",
       "iccUrl": "https://www.icc-cpi.int/situations/ukraine",
-      "terms": ["valery gerasimov", "gerasimov"]
+      "terms": [
+        "valery gerasimov",
+        "gerasimov"
+      ]
     },
     {
       "id": "icc-kobylash",
@@ -119,15 +136,18 @@
       "role": "Commander, Long-Range Aviation (Russian Aerospace Forces)",
       "country": "Russia",
       "baselineLocation": "Moscow, Russia",
-      "lat": 55.7600,
-      "lon": 37.6250,
+      "lat": 55.76,
+      "lon": 37.625,
       "warrantStatus": "Active Arrest Warrant Issued",
       "caseNumber": "ICC-01/22",
       "situation": "Situation in Ukraine",
       "warrantDate": "2024-03-05",
       "charges": "War crimes (directing attacks at civilian objects; causing excessive incidental harm) and crimes against humanity (inhumane acts) under Rome Statute Arts. 7 & 8.",
       "iccUrl": "https://www.icc-cpi.int/situations/ukraine",
-      "terms": ["sergei kobylash", "kobylash"]
+      "terms": [
+        "sergei kobylash",
+        "kobylash"
+      ]
     },
     {
       "id": "icc-sokolov",
@@ -145,7 +165,10 @@
       "warrantDate": "2024-03-05",
       "charges": "War crimes and crimes against humanity relating to missile strikes conducted by forces under command against Ukrainian civilian electric infrastructure.",
       "iccUrl": "https://www.icc-cpi.int/situations/ukraine",
-      "terms": ["viktor sokolov", "admiral sokolov"]
+      "terms": [
+        "viktor sokolov",
+        "admiral sokolov"
+      ]
     },
     {
       "id": "icc-akhundzada",
@@ -163,7 +186,10 @@
       "warrantDate": "2025-07-08",
       "charges": "Crime against humanity of persecution on gender and political grounds against Afghan women, girls, and allies under Rome Statute Art. 7(1)(h).",
       "iccUrl": "https://www.icc-cpi.int/afghanistan",
-      "terms": ["hibatullah akhundzada", "akhundzada"]
+      "terms": [
+        "hibatullah akhundzada",
+        "akhundzada"
+      ]
     },
     {
       "id": "icc-haqqani",
@@ -181,7 +207,9 @@
       "warrantDate": "2025-07-08",
       "charges": "Crime against humanity of persecution on gender grounds under Rome Statute Art. 7(1)(h).",
       "iccUrl": "https://www.icc-cpi.int/afghanistan",
-      "terms": ["abdul hakim haqqani"]
+      "terms": [
+        "abdul hakim haqqani"
+      ]
     },
     {
       "id": "icc-albashir",
@@ -199,7 +227,10 @@
       "warrantDate": "2009-03-04",
       "charges": "Genocide (three counts against Fur, Masalit, and Zaghawa groups), crimes against humanity (murder, extermination, torture, rape), and war crimes under Rome Statute Arts. 6, 7 & 8.",
       "iccUrl": "https://www.icc-cpi.int/darfur/albashir",
-      "terms": ["omar al-bashir", "al-bashir"]
+      "terms": [
+        "omar al-bashir",
+        "al-bashir"
+      ]
     },
     {
       "id": "icc-harun",
@@ -217,7 +248,10 @@
       "warrantDate": "2007-04-27",
       "charges": "20 counts of crimes against humanity and 22 counts of war crimes committed in Darfur, Sudan (2003–2004).",
       "iccUrl": "https://www.icc-cpi.int/darfur",
-      "terms": ["ahmad harun", "ahmed harun"]
+      "terms": [
+        "ahmad harun",
+        "ahmed harun"
+      ]
     },
     {
       "id": "icc-hussein",
@@ -227,15 +261,17 @@
       "role": "Former Minister of National Defense (Sudan)",
       "country": "Sudan",
       "baselineLocation": "Khartoum, Sudan",
-      "lat": 15.5500,
-      "lon": 32.5300,
+      "lat": 15.55,
+      "lon": 32.53,
       "warrantStatus": "Active Arrest Warrant Issued",
       "caseNumber": "ICC-02/05-01/12",
       "situation": "Situation in Darfur, Sudan",
       "warrantDate": "2012-03-01",
       "charges": "7 counts of crimes against humanity and 6 counts of war crimes committed in Darfur (2003–2004).",
       "iccUrl": "https://www.icc-cpi.int/darfur/hussein",
-      "terms": ["abdel rahim mohammed hussein"]
+      "terms": [
+        "abdel rahim mohammed hussein"
+      ]
     },
     {
       "id": "icc-kony",
@@ -245,33 +281,17 @@
       "role": "Commander-in-Chief, Lord's Resistance Army (LRA)",
       "country": "Uganda / Central African Republic",
       "baselineLocation": "Kafia Kingi / CAR Border Area",
-      "lat": 8.6500,
-      "lon": 24.4500,
+      "lat": 8.65,
+      "lon": 24.45,
       "warrantStatus": "Active Arrest Warrant (In Absentia Confirmation)",
       "caseNumber": "ICC-02/04-01/05",
       "situation": "Situation in Uganda",
       "warrantDate": "2005-07-08",
       "charges": "36 counts (later expanded to 39) of war crimes and crimes against humanity, including conscription of child soldiers, enslavement, murder, and sexual slavery.",
       "iccUrl": "https://www.icc-cpi.int/uganda/kony",
-      "terms": ["joseph kony"]
-    },
-    {
-      "id": "icc-gaddafi",
-      "name": "Saif al-Islam Gaddafi",
-      "initials": "SG",
-      "wikiSlug": "Saif_al-Islam_Gaddafi",
-      "role": "Political Figure (Libya)",
-      "country": "Libya",
-      "baselineLocation": "Zintan, Libya",
-      "lat": 31.9316,
-      "lon": 12.2529,
-      "warrantStatus": "Active Arrest Warrant Issued",
-      "caseNumber": "ICC-01/11-01/11",
-      "situation": "Situation in Libya",
-      "warrantDate": "2011-06-27",
-      "charges": "Two counts of crimes against humanity (murder and persecution) across Libya during February 2011.",
-      "iccUrl": "https://www.icc-cpi.int/libya/gaddafi",
-      "terms": ["saif al-islam gaddafi"]
+      "terms": [
+        "joseph kony"
+      ]
     },
     {
       "id": "icc-minaunghlaing",
@@ -289,7 +309,136 @@
       "warrantDate": "2024-11-27",
       "charges": "Application filed by the ICC Prosecutor for crimes against humanity of deportation and persecution of the Rohingya population committed in 2017.",
       "iccUrl": "https://www.icc-cpi.int/bangladesh-myanmar",
-      "terms": ["min aung hlaing"]
+      "terms": [
+        "min aung hlaing"
+      ]
+    },
+    {
+      "id": "icc-duterte",
+      "name": "Rodrigo Duterte",
+      "initials": "RD",
+      "wikiSlug": "Rodrigo_Duterte",
+      "role": "Former President of the Philippines",
+      "country": "Philippines",
+      "baselineLocation": "ICC Detention Center, The Hague, Netherlands",
+      "lat": 52.0942,
+      "lon": 4.3007,
+      "warrantStatus": "In ICC Custody — Trial Underway at The Hague",
+      "caseNumber": "ICC-01/21",
+      "situation": "Situation in the Republic of the Philippines",
+      "warrantDate": "2025-03-07",
+      "charges": "Crimes against humanity of murder committed in the context of the 'war on drugs' campaign (2011–2019) under Rome Statute Art. 7(1)(a). Arrested March 11, 2025; trial opened Nov 30, 2026.",
+      "iccUrl": "https://www.icc-cpi.int/philippines/duterte",
+      "terms": [
+        "rodrigo duterte",
+        "duterte"
+      ]
+    },
+    {
+      "id": "icc-elhishri",
+      "name": "Khaled Mohamed Ali El Hishri",
+      "initials": "KH",
+      "wikiSlug": "Khaled_Mohamed_Ali_El_Hishri",
+      "role": "Former Senior Official, Mitiga Prison (Libya)",
+      "country": "Libya",
+      "baselineLocation": "ICC Detention Center, The Hague, Netherlands",
+      "lat": 52.0955,
+      "lon": 4.303,
+      "warrantStatus": "In ICC Custody — Surrendered to The Hague (Dec 2025)",
+      "caseNumber": "ICC-01/11",
+      "situation": "Situation in Libya",
+      "warrantDate": "2025-07-10",
+      "charges": "War crimes and crimes against humanity (murder, torture, rape, and sexual violence) committed at Mitiga Prison, Tripoli (2015–2020). Arrested in Berlin July 2025; transferred to ICC Dec 1, 2025.",
+      "iccUrl": "https://www.icc-cpi.int/libya/al-hishri",
+      "terms": [
+        "el hishri",
+        "al-hishri",
+        "al-buti"
+      ]
+    },
+    {
+      "id": "icc-almasri",
+      "name": "Osama Elmasry Njeem",
+      "initials": "ON",
+      "wikiSlug": "Osama_Elmasry_Njeem",
+      "role": "Judicial Police Commander / Mitiga Detention Facility (Libya)",
+      "country": "Libya",
+      "baselineLocation": "Tripoli, Libya",
+      "lat": 32.8872,
+      "lon": 13.1913,
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/11",
+      "situation": "Situation in Libya",
+      "warrantDate": "2025-01-18",
+      "charges": "War crimes and crimes against humanity (murder, torture, cruel treatment, outrages upon personal dignity, rape) committed in Mitiga Prison since February 2015 under Rome Statute Arts. 7 & 8.",
+      "iccUrl": "https://www.icc-cpi.int/libya",
+      "terms": [
+        "osama elmasry njeem",
+        "almasri"
+      ]
+    },
+    {
+      "id": "icc-mindzaev",
+      "name": "Mikhail Mindzaev",
+      "initials": "MM",
+      "wikiSlug": "Mikhail_Mindzaev",
+      "role": "Former Minister of Internal Affairs (de facto South Ossetia)",
+      "country": "Georgia / South Ossetia (Europe)",
+      "baselineLocation": "Tskhinvali / Vladikavkaz, Caucasus",
+      "lat": 42.2276,
+      "lon": 43.9686,
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/15",
+      "situation": "Situation in Georgia",
+      "warrantDate": "2022-06-30",
+      "charges": "War crimes (unlawful confinement, torture, ill-treatment, hostage-taking, and unlawful transfer of ethnic Georgian civilians) during the August 2008 armed conflict under Rome Statute Art. 8.",
+      "iccUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "terms": [
+        "mikhail mindzaev",
+        "mindzaev"
+      ]
+    },
+    {
+      "id": "icc-guchmazov",
+      "name": "Gamlet Guchmazov",
+      "initials": "GG",
+      "wikiSlug": "Gamlet_Guchmazov",
+      "role": "Former Head of Preliminary Detention Facility (de facto South Ossetia)",
+      "country": "Georgia / South Ossetia (Europe)",
+      "baselineLocation": "Tskhinvali, South Ossetia",
+      "lat": 42.23,
+      "lon": 43.972,
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/15",
+      "situation": "Situation in Georgia",
+      "warrantDate": "2022-06-30",
+      "charges": "War crimes (unlawful confinement, torture, inhuman treatment, outrages upon personal dignity, hostage-taking) committed against ethnic Georgian civilians in August 2008.",
+      "iccUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "terms": [
+        "gamlet guchmazov",
+        "guchmazov"
+      ]
+    },
+    {
+      "id": "icc-sanakoev",
+      "name": "David Sanakoev",
+      "initials": "DS",
+      "wikiSlug": "David_Sanakoev",
+      "role": "Former Presidential Representative for Human Rights (de facto South Ossetia)",
+      "country": "Georgia / South Ossetia (Europe)",
+      "baselineLocation": "Tskhinvali, South Ossetia",
+      "lat": 42.2245,
+      "lon": 43.965,
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/15",
+      "situation": "Situation in Georgia",
+      "warrantDate": "2022-06-30",
+      "charges": "War crimes (hostage-taking and unlawful transfer of protected ethnic Georgian civilians) committed during the August 2008 armed conflict under Rome Statute Art. 8.",
+      "iccUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "terms": [
+        "david sanakoev",
+        "sanakoev"
+      ]
     }
   ]
 }
