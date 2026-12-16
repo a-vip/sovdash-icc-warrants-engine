@@ -2,8 +2,8 @@
   "version": "1.0.0",
   "engineRepo": "https://github.com/a-vip/sovdash-icc-warrants-engine",
   "court": "International Criminal Court (ICC)",
-  "updatedAt": "2026-12-16T10:52:51.546Z",
-  "count": 16,
+  "updatedAt": "2026-12-16T10:52:59.435Z",
+  "count": 21,
   "warrants": [
     {
       "id": "icc-netanyahu",
@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/netanyahu",
       "headline": "Active Arrest Warrant Issued — ICC-01/18 (2024-11-21)",
       "reportedAt": "2024-11-21T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-gallant",
@@ -49,7 +49,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/gallant",
       "headline": "Active Arrest Warrant Issued — ICC-01/18 (2024-11-21)",
       "reportedAt": "2024-11-21T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-putin",
@@ -72,7 +72,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/vladimir-vladimirovich-putin",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2023-03-17)",
       "reportedAt": "2023-03-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-lvova-belova",
@@ -95,7 +95,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/maria-alekseyevna-lvova-belova",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2023-03-17)",
       "reportedAt": "2023-03-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-shoigu",
@@ -118,7 +118,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-06-25)",
       "reportedAt": "2024-06-25T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-gerasimov",
@@ -141,7 +141,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-06-25)",
       "reportedAt": "2024-06-25T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-kobylash",
@@ -164,7 +164,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-03-05)",
       "reportedAt": "2024-03-05T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-sokolov",
@@ -187,7 +187,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-03-05)",
       "reportedAt": "2024-03-05T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-akhundzada",
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.icc-cpi.int/afghanistan",
       "headline": "Active Arrest Warrant Issued — ICC-02/17 (2025-07-08)",
       "reportedAt": "2025-07-08T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-haqqani",
@@ -233,7 +233,7 @@
       "sourceUrl": "https://www.icc-cpi.int/afghanistan",
       "headline": "Active Arrest Warrant Issued — ICC-02/17 (2025-07-08)",
       "reportedAt": "2025-07-08T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-albashir",
@@ -256,7 +256,7 @@
       "sourceUrl": "https://www.icc-cpi.int/darfur/albashir",
       "headline": "Active Arrest Warrants Issued (2009 & 2010) — ICC-02/05-01/09 (2009-03-04)",
       "reportedAt": "2009-03-04T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-harun",
@@ -279,7 +279,7 @@
       "sourceUrl": "https://www.icc-cpi.int/darfur",
       "headline": "Active Arrest Warrant Issued — ICC-02/05-01/07 (2007-04-27)",
       "reportedAt": "2007-04-27T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-hussein",
@@ -302,7 +302,7 @@
       "sourceUrl": "https://www.icc-cpi.int/darfur/hussein",
       "headline": "Active Arrest Warrant Issued — ICC-02/05-01/12 (2012-03-01)",
       "reportedAt": "2012-03-01T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-kony",
@@ -325,30 +325,7 @@
       "sourceUrl": "https://www.icc-cpi.int/uganda/kony",
       "headline": "Active Arrest Warrant (In Absentia Confirmation) — ICC-02/04-01/05 (2005-07-08)",
       "reportedAt": "2005-07-08T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
-    },
-    {
-      "id": "icc-gaddafi",
-      "name": "Saif al-Islam Gaddafi",
-      "initials": "SG",
-      "wikiSlug": "Saif_al-Islam_Gaddafi",
-      "role": "Political Figure (Libya)",
-      "country": "Libya",
-      "warrantStatus": "Active Arrest Warrant Issued",
-      "caseNumber": "ICC-01/11-01/11",
-      "situation": "Situation in Libya",
-      "warrantDate": "2011-06-27",
-      "charges": "Two counts of crimes against humanity (murder and persecution) across Libya during February 2011.",
-      "iccUrl": "https://www.icc-cpi.int/libya/gaddafi",
-      "lat": 31.9316,
-      "lon": 12.2529,
-      "locationName": "Zintan, Libya",
-      "locationMode": "baseline_last_known",
-      "sourceName": "International Criminal Court (icc-cpi.int)",
-      "sourceUrl": "https://www.icc-cpi.int/libya/gaddafi",
-      "headline": "Active Arrest Warrant Issued — ICC-01/11-01/11 (2011-06-27)",
-      "reportedAt": "2011-06-27T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     },
     {
       "id": "icc-minaunghlaing",
@@ -371,7 +348,145 @@
       "sourceUrl": "https://www.icc-cpi.int/bangladesh-myanmar",
       "headline": "ICC Prosecutor Warrant Application Pending — ICC-01/19 (2024-11-27)",
       "reportedAt": "2024-11-27T12:00:00.000Z",
-      "verifiedAt": "2026-12-16T10:52:51.546Z"
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
+    },
+    {
+      "id": "icc-duterte",
+      "name": "Rodrigo Duterte",
+      "initials": "RD",
+      "wikiSlug": "Rodrigo_Duterte",
+      "role": "Former President of the Philippines",
+      "country": "Philippines",
+      "warrantStatus": "In ICC Custody — Trial Underway at The Hague",
+      "caseNumber": "ICC-01/21",
+      "situation": "Situation in the Republic of the Philippines",
+      "warrantDate": "2025-03-07",
+      "charges": "Crimes against humanity of murder committed in the context of the 'war on drugs' campaign (2011–2019) under Rome Statute Art. 7(1)(a). Arrested March 11, 2025; trial opened Nov 30, 2026.",
+      "iccUrl": "https://www.icc-cpi.int/philippines/duterte",
+      "lat": 52.0942,
+      "lon": 4.3007,
+      "locationName": "ICC Detention Center, The Hague, Netherlands",
+      "locationMode": "baseline_last_known",
+      "sourceName": "International Criminal Court (icc-cpi.int)",
+      "sourceUrl": "https://www.icc-cpi.int/philippines/duterte",
+      "headline": "In ICC Custody — Trial Underway at The Hague — ICC-01/21 (2025-03-07)",
+      "reportedAt": "2025-03-07T12:00:00.000Z",
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
+    },
+    {
+      "id": "icc-elhishri",
+      "name": "Khaled Mohamed Ali El Hishri",
+      "initials": "KH",
+      "wikiSlug": "Khaled_Mohamed_Ali_El_Hishri",
+      "role": "Former Senior Official, Mitiga Prison (Libya)",
+      "country": "Libya",
+      "warrantStatus": "In ICC Custody — Surrendered to The Hague (Dec 2025)",
+      "caseNumber": "ICC-01/11",
+      "situation": "Situation in Libya",
+      "warrantDate": "2025-07-10",
+      "charges": "War crimes and crimes against humanity (murder, torture, rape, and sexual violence) committed at Mitiga Prison, Tripoli (2015–2020). Arrested in Berlin July 2025; transferred to ICC Dec 1, 2025.",
+      "iccUrl": "https://www.icc-cpi.int/libya/al-hishri",
+      "lat": 52.0955,
+      "lon": 4.303,
+      "locationName": "ICC Detention Center, The Hague, Netherlands",
+      "locationMode": "baseline_last_known",
+      "sourceName": "International Criminal Court (icc-cpi.int)",
+      "sourceUrl": "https://www.icc-cpi.int/libya/al-hishri",
+      "headline": "In ICC Custody — Surrendered to The Hague (Dec 2025) — ICC-01/11 (2025-07-10)",
+      "reportedAt": "2025-07-10T12:00:00.000Z",
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
+    },
+    {
+      "id": "icc-almasri",
+      "name": "Osama Elmasry Njeem",
+      "initials": "ON",
+      "wikiSlug": "Osama_Elmasry_Njeem",
+      "role": "Judicial Police Commander / Mitiga Detention Facility (Libya)",
+      "country": "Libya",
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/11",
+      "situation": "Situation in Libya",
+      "warrantDate": "2025-01-18",
+      "charges": "War crimes and crimes against humanity (murder, torture, cruel treatment, outrages upon personal dignity, rape) committed in Mitiga Prison since February 2015 under Rome Statute Arts. 7 & 8.",
+      "iccUrl": "https://www.icc-cpi.int/libya",
+      "lat": 32.8872,
+      "lon": 13.1913,
+      "locationName": "Tripoli, Libya",
+      "locationMode": "baseline_last_known",
+      "sourceName": "International Criminal Court (icc-cpi.int)",
+      "sourceUrl": "https://www.icc-cpi.int/libya",
+      "headline": "Active Arrest Warrant Issued — ICC-01/11 (2025-01-18)",
+      "reportedAt": "2025-01-18T12:00:00.000Z",
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
+    },
+    {
+      "id": "icc-mindzaev",
+      "name": "Mikhail Mindzaev",
+      "initials": "MM",
+      "wikiSlug": "Mikhail_Mindzaev",
+      "role": "Former Minister of Internal Affairs (de facto South Ossetia)",
+      "country": "Georgia / South Ossetia (Europe)",
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/15",
+      "situation": "Situation in Georgia",
+      "warrantDate": "2022-06-30",
+      "charges": "War crimes (unlawful confinement, torture, ill-treatment, hostage-taking, and unlawful transfer of ethnic Georgian civilians) during the August 2008 armed conflict under Rome Statute Art. 8.",
+      "iccUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "lat": 42.2276,
+      "lon": 43.9686,
+      "locationName": "Tskhinvali / Vladikavkaz, Caucasus",
+      "locationMode": "baseline_last_known",
+      "sourceName": "International Criminal Court (icc-cpi.int)",
+      "sourceUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "headline": "Active Arrest Warrant Issued — ICC-01/15 (2022-06-30)",
+      "reportedAt": "2022-06-30T12:00:00.000Z",
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
+    },
+    {
+      "id": "icc-guchmazov",
+      "name": "Gamlet Guchmazov",
+      "initials": "GG",
+      "wikiSlug": "Gamlet_Guchmazov",
+      "role": "Former Head of Preliminary Detention Facility (de facto South Ossetia)",
+      "country": "Georgia / South Ossetia (Europe)",
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/15",
+      "situation": "Situation in Georgia",
+      "warrantDate": "2022-06-30",
+      "charges": "War crimes (unlawful confinement, torture, inhuman treatment, outrages upon personal dignity, hostage-taking) committed against ethnic Georgian civilians in August 2008.",
+      "iccUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "lat": 42.23,
+      "lon": 43.972,
+      "locationName": "Tskhinvali, South Ossetia",
+      "locationMode": "baseline_last_known",
+      "sourceName": "International Criminal Court (icc-cpi.int)",
+      "sourceUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "headline": "Active Arrest Warrant Issued — ICC-01/15 (2022-06-30)",
+      "reportedAt": "2022-06-30T12:00:00.000Z",
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
+    },
+    {
+      "id": "icc-sanakoev",
+      "name": "David Sanakoev",
+      "initials": "DS",
+      "wikiSlug": "David_Sanakoev",
+      "role": "Former Presidential Representative for Human Rights (de facto South Ossetia)",
+      "country": "Georgia / South Ossetia (Europe)",
+      "warrantStatus": "Active Arrest Warrant Issued",
+      "caseNumber": "ICC-01/15",
+      "situation": "Situation in Georgia",
+      "warrantDate": "2022-06-30",
+      "charges": "War crimes (hostage-taking and unlawful transfer of protected ethnic Georgian civilians) committed during the August 2008 armed conflict under Rome Statute Art. 8.",
+      "iccUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "lat": 42.2245,
+      "lon": 43.965,
+      "locationName": "Tskhinvali, South Ossetia",
+      "locationMode": "baseline_last_known",
+      "sourceName": "International Criminal Court (icc-cpi.int)",
+      "sourceUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
+      "headline": "Active Arrest Warrant Issued — ICC-01/15 (2022-06-30)",
+      "reportedAt": "2022-06-30T12:00:00.000Z",
+      "verifiedAt": "2026-12-16T10:52:59.435Z"
     }
   ]
 }
