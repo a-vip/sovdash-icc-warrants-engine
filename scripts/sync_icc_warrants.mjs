@@ -87,17 +87,27 @@ async function fetchTier1News() {
 }
 
 async function verifyIccUrl(url) {
-  try {
-    const res = await fetch(url, {
-      method: 'HEAD',
-      redirect: 'follow',
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SovDash-ICC-Engine/1.0)' },
-      signal: AbortSignal.timeout(6000)
-    });
-    return res.status < 500 && res.status !== 404 && res.status !== 410;
-  } catch {
-    return true;
+  for (const method of ['HEAD', 'GET']) {
+    try {
+      const res = await fetch(url, {
+        method,
+        redirect: 'follow',
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+        },
+        signal: AbortSignal.timeout(7000)
+      });
+      if (method === 'GET' && res.body) {
+        try { await res.body.cancel(); } catch {}
+      }
+      if (res.status < 500 && res.status !== 404 && res.status !== 410) return true;
+      if (method === 'HEAD') continue;
+      return false;
+    } catch {
+      if (method === 'GET') return true;
+    }
   }
+  return true;
 }
 
 async function main() {
