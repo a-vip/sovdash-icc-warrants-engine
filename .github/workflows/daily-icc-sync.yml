@@ -15,10 +15,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js 20
+      - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Sync & verify ICC arrest warrants and Tier-1 location signals
         run: npm run sync
@@ -32,5 +32,6 @@ jobs:
             echo "ICC warrants feed unchanged."
           else
             git commit -m "chore(icc): automated warrant & Tier-1 location sync"
+            git pull --rebase origin main || true
             git push
           fi
