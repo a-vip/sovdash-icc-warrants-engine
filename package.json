@@ -1,0 +1,15 @@
+{
+  "name": "sovdash-icc-warrants-engine",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Automated ICC Arrest Warrants & International Crimes Monitoring Engine powering app.sovdash.com.",
+  "scripts": {
+    "sync": "node scripts/sync_icc_warrants.mjs",
+    "verify": "node scripts/sync_icc_warrants.mjs --verify-only"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
