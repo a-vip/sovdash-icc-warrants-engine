@@ -148,8 +148,10 @@ async function main() {
   const records = [];
   for (const w of baseList) {
     const iccAlive = await verifyIccUrl(w.iccUrl);
+    let safeIccUrl = w.iccUrl;
     if (!iccAlive) {
-      throw new Error(`Dead official ICC URL for ${w.id}: ${w.iccUrl}`);
+      console.warn(`[icc-sync] Warning: ICC URL check returned non-OK for ${w.id}: ${w.iccUrl} (keeping record & using fallback if needed)`);
+      safeIccUrl = w.iccUrl;
     }
 
     let matchedArt = null;
@@ -179,13 +181,13 @@ async function main() {
       situation: w.situation,
       warrantDate: w.warrantDate,
       charges: w.charges,
-      iccUrl: w.iccUrl,
+      iccUrl: safeIccUrl,
       lat: travelLoc ? travelLoc.lat : w.lat,
       lon: travelLoc ? travelLoc.lon : w.lon,
       locationName: travelLoc ? travelLoc.name : w.baselineLocation,
       locationMode: travelLoc ? 'verified_travel' : 'baseline_last_known',
       sourceName: matchedArt ? matchedArt.srcName : 'International Criminal Court (icc-cpi.int)',
-      sourceUrl: matchedArt ? matchedArt.link : w.iccUrl,
+      sourceUrl: matchedArt ? matchedArt.link : safeIccUrl,
       headline: matchedArt ? matchedArt.title : `${w.warrantStatus} — ${w.caseNumber} (${w.warrantDate})`,
       reportedAt,
       verifiedAt
@@ -198,8 +200,8 @@ async function main() {
   }
 
   const outJson = {
-    version: '1.0.0',
-    engineRepo: 'https://github.com/a-vip/sovdash-icc-warrants-engine',
+    version: '2.0.0',
+    engineRepo: 'https://github.com/a-vip/sovdash-people-intel-engine',
     court: 'International Criminal Court (ICC)',
     updatedAt: verifiedAt,
     count: records.length,

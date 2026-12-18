@@ -1,15 +1,15 @@
-name: ICC Arrest Warrants & Location Verification Sync
+name: SovDash People Intelligence Sync (VIPs, Tech Oligarchs & ICC Warrants)
 
 on:
   schedule:
-    - cron: '40 */12 * * *'
+    - cron: '23 */4 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  sync-icc-warrants:
+  sync-people-intel:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,18 +20,18 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Sync & verify ICC arrest warrants and Tier-1 location signals
+      - name: Sync & verify VIPs, Tech Oligarchs & ICC Arrest Warrants
         run: npm run sync
 
-      - name: Commit updated ICC feeds
+      - name: Commit updated People Intelligence feeds
         run: |
-          git config user.name "sovdash-icc-bot"
+          git config user.name "sovdash-people-bot"
           git config user.email "bot@sovdash.com"
           git add dist/
           if git diff --cached --quiet; then
-            echo "ICC warrants feed unchanged."
+            echo "People intelligence feeds unchanged."
           else
-            git commit -m "chore(icc): automated warrant & Tier-1 location sync"
+            git commit -m "chore(people-intel): automated VIPs, oligarchs & ICC warrants sync"
             git pull --rebase origin main || true
             git push
           fi

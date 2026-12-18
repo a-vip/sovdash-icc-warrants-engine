@@ -1,11 +1,13 @@
 {
-  "name": "sovdash-icc-warrants-engine",
-  "version": "1.0.0",
+  "name": "sovdash-people-intel-engine",
+  "version": "2.0.0",
   "private": false,
   "type": "module",
-  "description": "Automated ICC Arrest Warrants & International Crimes Monitoring Engine powering app.sovdash.com.",
+  "description": "Automated People Intelligence Engine (World Leaders / VIPs, Tech Oligarchs & ICC Arrest Warrants) powering app.sovdash.com.",
   "scripts": {
-    "sync": "node scripts/sync_icc_warrants.mjs",
+    "sync": "node scripts/sync_all.mjs",
+    "sync:icc": "node scripts/sync_icc_warrants.mjs",
+    "sync:people": "node scripts/sync_all.mjs --people-only",
     "verify": "node scripts/sync_icc_warrants.mjs --verify-only"
   },
   "engines": {
