@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "engineRepo": "https://github.com/a-vip/sovdash-icc-warrants-engine",
   "court": "International Criminal Court (ICC)",
-  "updatedAt": "2026-12-18T05:50:22.133Z",
+  "updatedAt": "2026-12-18T17:50:51.000Z",
   "count": 21,
   "warrants": [
     {
@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/netanyahu",
       "headline": "Active Arrest Warrant Issued — ICC-01/18 (2024-11-21)",
       "reportedAt": "2024-11-21T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-gallant",
@@ -49,7 +49,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/gallant",
       "headline": "Active Arrest Warrant Issued — ICC-01/18 (2024-11-21)",
       "reportedAt": "2024-11-21T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-putin",
@@ -72,7 +72,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/vladimir-vladimirovich-putin",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2023-03-17)",
       "reportedAt": "2023-03-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-lvova-belova",
@@ -95,7 +95,7 @@
       "sourceUrl": "https://www.icc-cpi.int/defendant/maria-alekseyevna-lvova-belova",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2023-03-17)",
       "reportedAt": "2023-03-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-shoigu",
@@ -118,7 +118,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-06-25)",
       "reportedAt": "2024-06-25T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-gerasimov",
@@ -141,7 +141,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-06-25)",
       "reportedAt": "2024-06-25T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-kobylash",
@@ -164,7 +164,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-03-05)",
       "reportedAt": "2024-03-05T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-sokolov",
@@ -187,7 +187,7 @@
       "sourceUrl": "https://www.icc-cpi.int/situations/ukraine",
       "headline": "Active Arrest Warrant Issued — ICC-01/22 (2024-03-05)",
       "reportedAt": "2024-03-05T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-akhundzada",
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.icc-cpi.int/afghanistan",
       "headline": "Active Arrest Warrant Issued — ICC-02/17 (2025-07-08)",
       "reportedAt": "2025-07-08T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-haqqani",
@@ -233,7 +233,7 @@
       "sourceUrl": "https://www.icc-cpi.int/afghanistan",
       "headline": "Active Arrest Warrant Issued — ICC-02/17 (2025-07-08)",
       "reportedAt": "2025-07-08T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-albashir",
@@ -256,7 +256,7 @@
       "sourceUrl": "https://www.icc-cpi.int/darfur/albashir",
       "headline": "Active Arrest Warrants Issued (2009 & 2010) — ICC-02/05-01/09 (2009-03-04)",
       "reportedAt": "2009-03-04T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-harun",
@@ -279,7 +279,7 @@
       "sourceUrl": "https://www.icc-cpi.int/darfur",
       "headline": "Active Arrest Warrant Issued — ICC-02/05-01/07 (2007-04-27)",
       "reportedAt": "2007-04-27T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-hussein",
@@ -302,7 +302,7 @@
       "sourceUrl": "https://www.icc-cpi.int/darfur/hussein",
       "headline": "Active Arrest Warrant Issued — ICC-02/05-01/12 (2012-03-01)",
       "reportedAt": "2012-03-01T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-kony",
@@ -325,7 +325,7 @@
       "sourceUrl": "https://www.icc-cpi.int/uganda/kony",
       "headline": "Active Arrest Warrant (In Absentia Confirmation) — ICC-02/04-01/05 (2005-07-08)",
       "reportedAt": "2005-07-08T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-minaunghlaing",
@@ -348,7 +348,7 @@
       "sourceUrl": "https://www.icc-cpi.int/bangladesh-myanmar",
       "headline": "ICC Prosecutor Warrant Application Pending — ICC-01/19 (2024-11-27)",
       "reportedAt": "2024-11-27T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-duterte",
@@ -371,7 +371,7 @@
       "sourceUrl": "https://www.icc-cpi.int/philippines/duterte",
       "headline": "In ICC Custody — Trial Underway at The Hague — ICC-01/21 (2025-03-07)",
       "reportedAt": "2025-03-07T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-elhishri",
@@ -394,7 +394,7 @@
       "sourceUrl": "https://www.icc-cpi.int/cases/el-hishri",
       "headline": "In ICC Custody — Surrendered to The Hague (Dec 2025) — ICC-01/11 (2025-07-10)",
       "reportedAt": "2025-07-10T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-almasri",
@@ -417,7 +417,7 @@
       "sourceUrl": "https://www.icc-cpi.int/libya",
       "headline": "Active Arrest Warrant Issued — ICC-01/11 (2025-01-18)",
       "reportedAt": "2025-01-18T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-mindzaev",
@@ -440,7 +440,7 @@
       "sourceUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
       "headline": "Active Arrest Warrant Issued — ICC-01/15 (2022-06-30)",
       "reportedAt": "2022-06-30T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-guchmazov",
@@ -463,7 +463,7 @@
       "sourceUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
       "headline": "Active Arrest Warrant Issued — ICC-01/15 (2022-06-30)",
       "reportedAt": "2022-06-30T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     },
     {
       "id": "icc-sanakoev",
@@ -486,7 +486,7 @@
       "sourceUrl": "https://www.icc-cpi.int/cases/mindzaev-guchmazov-and-sanakoev",
       "headline": "Active Arrest Warrant Issued — ICC-01/15 (2022-06-30)",
       "reportedAt": "2022-06-30T12:00:00.000Z",
-      "verifiedAt": "2026-12-18T05:50:22.133Z"
+      "verifiedAt": "2026-12-18T17:50:51.000Z"
     }
   ]
 }
