@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:22:54.561Z",
+  "updatedAt": "2026-12-18T20:23:53.371Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
   "confirmedCount": 31,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T16:02:05.000Z",
       "reportedAt": "2026-12-17T16:02:05.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.220Z"
+      "verifiedAt": "2026-12-18T20:23:47.547Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.305Z"
+      "verifiedAt": "2026-12-18T20:23:47.571Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.310Z"
+      "verifiedAt": "2026-12-18T20:23:47.572Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.314Z"
+      "verifiedAt": "2026-12-18T20:23:47.575Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T14:11:23.000Z",
       "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.316Z"
+      "verifiedAt": "2026-12-18T20:23:47.576Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:28:05.000Z",
       "reportedAt": "2026-12-18T10:28:05.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.320Z"
+      "verifiedAt": "2026-12-18T20:23:47.578Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.760Z"
+      "verifiedAt": "2026-12-18T20:23:48.238Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T14:01:01.000Z",
       "reportedAt": "2026-12-16T14:01:01.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.790Z"
+      "verifiedAt": "2026-12-18T20:23:48.250Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T14:21:22.000Z",
       "reportedAt": "2026-12-18T14:21:22.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.792Z"
+      "verifiedAt": "2026-12-18T20:23:48.258Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T13:28:12.000Z",
       "reportedAt": "2026-12-17T13:28:12.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.803Z"
+      "verifiedAt": "2026-12-18T20:23:48.268Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.819Z"
+      "verifiedAt": "2026-12-18T20:23:48.271Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:52.837Z",
-      "verifiedAt": "2026-12-18T20:22:52.837Z"
+      "reportedAt": "2026-12-18T20:23:48.401Z",
+      "verifiedAt": "2026-12-18T20:23:48.401Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.926Z"
+      "verifiedAt": "2026-12-18T20:23:48.773Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.958Z"
+      "verifiedAt": "2026-12-18T20:23:48.816Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T23:09:00.000Z",
       "reportedAt": "2026-12-16T23:09:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.964Z"
+      "verifiedAt": "2026-12-18T20:23:48.850Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T08:00:00.000Z",
       "reportedAt": "2026-12-17T08:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:52.995Z"
+      "verifiedAt": "2026-12-18T20:23:48.872Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.010Z"
+      "verifiedAt": "2026-12-18T20:23:48.876Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:38:09.000Z",
       "reportedAt": "2026-12-17T17:38:09.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.013Z"
+      "verifiedAt": "2026-12-18T20:23:48.894Z"
     },
     {
       "id": "vip-ir",
@@ -582,17 +582,17 @@
       "locationMode": "verified_in_capital",
       "lat": 35.6892,
       "lon": 51.389,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 15 December (base: Presidential Office).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Presidential Office).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "ریاست جمهوری",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiZlQ4cmVmNVBfa0l0c1UxeGIzTFF5bEJsZmQwV2lMWGFoVVByZldqaFBuRmtwQlNGUnZaR1R1Vjl2eWlD?oc=5",
-      "headline": "President Pezeshkian commends Pope Leo XIV for anti-war stance",
-      "evidenceSummary": "ریاست جمهوری release (15 Dec): President Pezeshkian commends Pope Leo XIV for anti-war stance.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-15T11:35:39.000Z",
-      "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.108Z"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nZERBSWZldkhTcThpd1ZfVk9MVGZZMkhBZ09fa3U1WlNqNzNNSk9YLVVWNktrblJzY1AyaEpZRjI3N3Yx?oc=5",
+      "headline": "Iran will counter economic pressure through trade, diplomacy: President Pezeshkian",
+      "evidenceSummary": "ریاست جمهوری release (16 Dec): Iran will counter economic pressure through trade, diplomacy: President Pezeshkian.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-16T08:00:00.000Z",
+      "reportedAt": "2026-12-16T08:00:00.000Z",
+      "verifiedAt": "2026-12-18T20:23:49.289Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-14T18:51:00.000Z",
       "reportedAt": "2026-12-14T18:51:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.127Z"
+      "verifiedAt": "2026-12-18T20:23:49.337Z"
     },
     {
       "id": "vip-br",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T02:56:00.000Z",
       "reportedAt": "2026-12-16T02:56:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.138Z"
+      "verifiedAt": "2026-12-18T20:23:49.383Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T09:38:00.000Z",
       "reportedAt": "2026-12-16T09:38:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.162Z"
+      "verifiedAt": "2026-12-18T20:23:49.390Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.176Z"
+      "verifiedAt": "2026-12-18T20:23:49.394Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.191Z",
-      "verifiedAt": "2026-12-18T20:22:53.191Z"
+      "reportedAt": "2026-12-18T20:23:49.456Z",
+      "verifiedAt": "2026-12-18T20:23:49.456Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.258Z",
-      "verifiedAt": "2026-12-18T20:22:53.258Z"
+      "reportedAt": "2026-12-18T20:23:49.805Z",
+      "verifiedAt": "2026-12-18T20:23:49.805Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T11:26:49.000Z",
       "reportedAt": "2026-12-18T11:26:49.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.279Z"
+      "verifiedAt": "2026-12-18T20:23:49.844Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T17:08:58.000Z",
       "reportedAt": "2026-12-18T17:08:58.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.291Z"
+      "verifiedAt": "2026-12-18T20:23:49.855Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T18:46:00.000Z",
       "reportedAt": "2026-12-14T18:46:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.317Z"
+      "verifiedAt": "2026-12-18T20:23:49.881Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.342Z"
+      "verifiedAt": "2026-12-18T20:23:49.919Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.346Z"
+      "verifiedAt": "2026-12-18T20:23:49.970Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.404Z"
+      "verifiedAt": "2026-12-18T20:23:50.310Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.437Z",
-      "verifiedAt": "2026-12-18T20:22:53.437Z"
+      "reportedAt": "2026-12-18T20:23:50.335Z",
+      "verifiedAt": "2026-12-18T20:23:50.335Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.467Z",
-      "verifiedAt": "2026-12-18T20:22:53.467Z"
+      "reportedAt": "2026-12-18T20:23:50.357Z",
+      "verifiedAt": "2026-12-18T20:23:50.357Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.508Z",
-      "verifiedAt": "2026-12-18T20:22:53.508Z"
+      "reportedAt": "2026-12-18T20:23:50.399Z",
+      "verifiedAt": "2026-12-18T20:23:50.399Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.523Z"
+      "verifiedAt": "2026-12-18T20:23:50.425Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.540Z",
-      "verifiedAt": "2026-12-18T20:22:53.540Z"
+      "reportedAt": "2026-12-18T20:23:50.525Z",
+      "verifiedAt": "2026-12-18T20:23:50.525Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T18:00:00.000Z",
       "reportedAt": "2026-12-16T18:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.567Z"
+      "verifiedAt": "2026-12-18T20:23:50.732Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:22:53.586Z",
-      "verifiedAt": "2026-12-18T20:22:53.586Z"
+      "reportedAt": "2026-12-18T20:23:50.804Z",
+      "verifiedAt": "2026-12-18T20:23:50.804Z"
     },
     {
       "id": "vip-bd",
@@ -1212,7 +1212,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:29:46.000Z",
       "reportedAt": "2026-12-17T17:29:46.000Z",
-      "verifiedAt": "2026-12-18T20:22:53.621Z"
+      "verifiedAt": "2026-12-18T20:23:50.855Z"
     }
   ]
 }
