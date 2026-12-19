@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T20:23:53.371Z",
+  "updatedAt": "2026-12-19T05:30:51.402Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 31,
+  "confirmedCount": 32,
   "verifiedTravelCount": 8,
   "items": [
     {
@@ -24,17 +24,17 @@
       "locationMode": "verified_in_capital",
       "lat": 38.8977,
       "lon": -77.0365,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: The White House).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: The White House).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "The White House",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkxuc1liUnE2Qkk1MTB0T29rcmd6ZVVoaE55LXVqWFVHZUpuNUxUcENqTXhNSjE2OXZfellVdVBoRjR0RjVTdGdYOGtreVJjYmxra19weWd1T3kzYnJLMU9PVGpEOUhWdjBEX1FYOVI1cDVPOHFlWmlfc18zVG5EZFJYSzVnd09uXzNwZF9yYWk4THdWUDc4UmVpaldKNFlyUGJPb1ZwS3FDTEN1Z0VSZVE1R1R0SFd4M3F6c0xSZ2tPdw?oc=5",
-      "headline": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
-      "evidenceSummary": "The White House release (17 Dec): President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZklsOWx2UndrenVfa1lUSWdENEY4bmZxSFBhWkJESE1lQzRBZmYxYm9oZFNncWdNVEF3VjN4ay1ld3BtbDBJaksyRE5wUDFvUzZyOE1POTYtZ2VNWlNQTWdpLUxNSF9jVTdvbXZZaFZ6aW4zTUZ0X2tRODVHY3Y4ZnZQU0d4NHVPb1IybGFYVnFnSnJvcjBoWHZPcG0yY00?oc=5",
+      "headline": "President Trump Greets the President of the Republic of Korea",
+      "evidenceSummary": "The White House release (18 Dec): President Trump Greets the President of the Republic of Korea.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-17T16:02:05.000Z",
-      "reportedAt": "2026-12-17T16:02:05.000Z",
-      "verifiedAt": "2026-12-18T20:23:47.547Z"
+      "confirmedAt": "2026-12-18T21:55:53.000Z",
+      "reportedAt": "2026-12-18T21:55:53.000Z",
+      "verifiedAt": "2026-12-19T05:30:45.509Z"
     },
     {
       "id": "vip-uk",
@@ -62,10 +62,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEhFT19OTGFnZmZwMEtoVWl5eWxHNzVfZk5sQktNTEoxZXV6WGhqRVB1WjJCeUlxUFByTlRWR1Z2S1M0YXU0b08yUV9wRnpUQUgzbGx5WGFoRGo2b0R6c3hyTTYtRUNWdDZ6ZjdQTURRQU41VHVhWmZGekIwWmRsQUctNjVHSTV2bDF4ejdyNHBycjg?oc=5",
       "headline": "Cabinet Office - The Rt Hon Andy Burnham MP Hospitality - November 2026",
       "evidenceSummary": "GOV.UK release (15 Dec): Cabinet Office - The Rt Hon Andy Burnham MP Hospitality - November 2026.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-18T20:23:47.571Z"
+      "verifiedAt": "2026-12-19T05:30:45.536Z"
     },
     {
       "id": "vip-fr",
@@ -87,7 +87,7 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "lastSeenText": "Last seen in talks in Paris, France on 16 December; city-level location (event time unspecified).",
-      "nextScheduledText": null,
+      "nextScheduledText": "Next: Reported schedule (18 December) — France passes 2027 budget, Macron's last, ahead of presidential vote",
       "sourceType": "News",
       "sourceName": "The Kyiv Independent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGpzQ1M1Zzc3MTlhbVRlV3lpSHJSR1Mzdk1iaGhzVzNGR1JScFFVZS1xeHR1V3Y5M0JheW5aeVdRUFo0MFhwZXFqUlhuV0FsYWI5MjJoSzhhbktBN0RQc1RIcWNqVHZNQThEV0Z3Z1d0Q3Fud2dTVHJJeGFTLVZLQkwydWR1X2hGNy1BRFc3cw?oc=5",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-18T20:23:47.572Z"
+      "verifiedAt": "2026-12-19T05:30:45.537Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:47.575Z"
+      "verifiedAt": "2026-12-19T05:30:45.539Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T14:11:23.000Z",
       "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-18T20:23:47.576Z"
+      "verifiedAt": "2026-12-19T05:30:45.541Z"
     },
     {
       "id": "vip-eu",
@@ -171,25 +171,25 @@
       "country": "European Union",
       "countryCode": "eu",
       "seatVenue": "Berlaymont Building",
-      "venueName": "Berlaymont Building",
+      "venueName": "European Council (Europa Building)",
       "cityCountry": "Brussels, Belgium",
-      "displayLocation": "Berlaymont Building, Brussels, Belgium",
-      "locationName": "Berlaymont Building, Brussels, Belgium",
-      "locationPrecision": "seat_inferred",
+      "displayLocation": "European Council (Europa Building), Brussels, Belgium",
+      "locationName": "European Council (Europa Building), Brussels, Belgium",
+      "locationPrecision": "venue",
       "locationMode": "verified_in_capital",
-      "lat": 50.8438,
-      "lon": 4.3826,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Berlaymont Building).",
+      "lat": 50.8424,
+      "lon": 4.3812,
+      "lastSeenText": "Last seen at European Council (Europa Building) on 17 December; event time unspecified.",
       "nextScheduledText": "Next: Reported schedule (16 December) — President von der Leyen and Commissioner Kos to visit Serbia following explosion in Barič",
       "sourceType": "Official",
-      "sourceName": "Audiovisual Service",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZmdoSGs1Nm5ROExsQkhaSTF0bmlvbWVrdlZjWkJhZmptdTIweFZmTXVQV19TSWZSbVpOaGNFd0ZURWJRYUxlamU1Q2dIM3ByX3ZzYzZMZk10SU9qYW45RFJzd0ZteFU?oc=5",
-      "headline": "European Commission President Ursula von der LEYEN in Belgrade, Serbia",
-      "evidenceSummary": "Audiovisual Service release (18 Dec): European Commission President Ursula von der LEYEN in Belgrade, Serbia.",
+      "sourceName": "EEAS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOGxwT2RZS01sem0wQ2dpRnRZc3RUeTluRW9OWGItS2J1V1RVVmdlbWl6ZFZzMFVfZXU4eEpqZGJCZ2xETktSR1VpM2xkaERzUzctd3NhMFJTRW9XRS1SdVhmTFRtUExaVDkzLTVGLTI1RTNwbmpxeThBbjItelZIR0Y0YmZoY2lvQzBlTlpnNllreEhGNjFJX0xqZTZ1TU9iZ3pSc0tsT01ydE9OOHBhZFFFQUQ0aEhkZGI4bnUzd3RZWHJ4R0V6U1ZSa3BvV3BZWnBrZVEzYVFMb0FtdHZFQg?oc=5",
+      "headline": "Statement by President von der Leyen with President Costa and Taoiseach Martin following the European Council meeting of December 2026",
+      "evidenceSummary": "EEAS release (17 Dec): Statement by President von der Leyen with President Costa and Taoiseach Martin following the European Council meeting of December 2026.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T10:28:05.000Z",
-      "reportedAt": "2026-12-18T10:28:05.000Z",
-      "verifiedAt": "2026-12-18T20:23:47.578Z"
+      "confirmedAt": "2026-12-17T15:07:55.000Z",
+      "reportedAt": "2026-12-17T15:07:55.000Z",
+      "verifiedAt": "2026-12-19T05:30:45.544Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.238Z"
+      "verifiedAt": "2026-12-19T05:30:46.324Z"
     },
     {
       "id": "vip-ru",
@@ -245,13 +245,13 @@
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "Президент России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0weF9XdzJxbGFxWFFQVnlRTTNpd3o0bUdmWnYtNGU3V0pXcVF0Ym9mMFZQSTZzNWhsMW9seFpFMEtnTTJlNXdnaUhiR0UyQVljdUh1b1JzOFREcGRn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLQTcxQzhub0ZrRlQ4MEJ2NGpfSEhHc1E1cGRvRUhsbVNCcjVwWlVJcmZhbHhGVDk0d3J3amZrS1ltRTFtckFMdm1HODdaTzR2SW5rQnppWkR0MUxsYi01QzdOdw?oc=5",
       "headline": "Vladimir Putin had a telephone conversation with Georgy Kamanin",
       "evidenceSummary": "Президент России release (16 Dec): Vladimir Putin had a telephone conversation with Georgy Kamanin.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-16T14:01:01.000Z",
-      "reportedAt": "2026-12-16T14:01:01.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.250Z"
+      "confirmedAt": "2026-12-16T14:34:11.000Z",
+      "reportedAt": "2026-12-16T14:34:11.000Z",
+      "verifiedAt": "2026-12-19T05:30:46.345Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T14:21:22.000Z",
       "reportedAt": "2026-12-18T14:21:22.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.258Z"
+      "verifiedAt": "2026-12-19T05:30:46.350Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T13:28:12.000Z",
       "reportedAt": "2026-12-17T13:28:12.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.268Z"
+      "verifiedAt": "2026-12-19T05:30:46.357Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.271Z"
+      "verifiedAt": "2026-12-19T05:30:46.360Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:48.401Z",
-      "verifiedAt": "2026-12-18T20:23:48.401Z"
+      "reportedAt": "2026-12-19T05:30:46.369Z",
+      "verifiedAt": "2026-12-19T05:30:46.369Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.773Z"
+      "verifiedAt": "2026-12-19T05:30:46.845Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.816Z"
+      "verifiedAt": "2026-12-19T05:30:46.900Z"
     },
     {
       "id": "vip-ua",
@@ -450,25 +450,25 @@
       "country": "Ukraine",
       "countryCode": "ua",
       "seatVenue": "Bankova Street (Presidential Office)",
-      "venueName": "Bankova Street (Presidential Office)",
-      "cityCountry": "Kyiv, Ukraine",
-      "displayLocation": "Bankova Street (Presidential Office), Kyiv, Ukraine",
-      "locationName": "Bankova Street (Presidential Office), Kyiv, Ukraine",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
-      "lat": 50.4443,
-      "lon": 30.529,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Bankova Street (Presidential Office)).",
+      "venueName": null,
+      "cityCountry": "Beijing, China",
+      "displayLocation": "Beijing, China",
+      "locationName": "Beijing, China",
+      "locationPrecision": "city",
+      "locationMode": "verified_travel",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "lastSeenText": "Last seen in Beijing, China on 12 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "Офіційне інтернет-представництво Президента України",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1JQU1pQdDEzLTgzck11eDh0UmYtYnh4Y1BkRDR4aWhkWE5Fb0R2MF9DNWxwa3d5cGdzNlA5Y2J5ZEFXWXpfV2lubWw0bnFBejJYMTg2VGoxTTB4UUItTE5rMFFMSHN0ckhPbTNEWlh4aS1RNDBGZDctOG03ajBfcTZuTUNRTjl4TkxJRmJQRUxjSFBuSEJ4TjhuVmNyVWlHbkZaMVl3?oc=5",
-      "headline": "Volodymyr Zelenskyy and Mark Rutte Discussed Support for the Defense of Ukraine’s Skies and Additional Contributions to the PURL Program — Official website of the President of Ukraine - Офіційне інтернет-представництво Президента України",
-      "evidenceSummary": "Офіційне інтернет-представництво Президента України release (16 Dec): Volodymyr Zelenskyy and Mark Rutte Discussed Support for the Defense of Ukraine’s Skies and Additional Contributions to the PURL Program — Official website of the President of Ukraine - Офіційне інтернет-представництво Президента України.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjZzektENXc2bmFIaVN0QktLaGFUNnppdDlyZFRfOS1ibWp6cXU4OEFUSXNvTjdZSlRhM081S3dJOU0wQTJmQjNZSDF6d0llTjNka1diVlhsQVhnLXkzb19LVTlnS1E5RE9Kblp3SDB4Vnk5aGZZNDlHcHM5UGhMVWgtNzFTWUx0T1VOaHkwOW9PbzRtQVBTRGw2b05IX0dhTXBMT2t3?oc=5",
+      "headline": "Volodymyr Zelenskyy and Donald Tusk Discussed His Visit to China and European Issues - Офіційне інтернет-представництво Президента України",
+      "evidenceSummary": "Офіційне інтернет-представництво Президента України release (12 Dec): Volodymyr Zelenskyy and Donald Tusk Discussed His Visit to China and European Issues - Офіційне інтернет-представництво Президента України.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-16T23:09:00.000Z",
-      "reportedAt": "2026-12-16T23:09:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.850Z"
+      "confirmedAt": "2026-12-12T15:34:00.000Z",
+      "reportedAt": "2026-12-12T15:34:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:46.924Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T08:00:00.000Z",
       "reportedAt": "2026-12-17T08:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.872Z"
+      "verifiedAt": "2026-12-19T05:30:46.932Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.876Z"
+      "verifiedAt": "2026-12-19T05:30:46.939Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:38:09.000Z",
       "reportedAt": "2026-12-17T17:38:09.000Z",
-      "verifiedAt": "2026-12-18T20:23:48.894Z"
+      "verifiedAt": "2026-12-19T05:30:46.945Z"
     },
     {
       "id": "vip-ir",
@@ -582,17 +582,17 @@
       "locationMode": "verified_in_capital",
       "lat": 35.6892,
       "lon": 51.389,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Presidential Office).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 15 December (base: Presidential Office).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "ریاست جمهوری",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nZERBSWZldkhTcThpd1ZfVk9MVGZZMkhBZ09fa3U1WlNqNzNNSk9YLVVWNktrblJzY1AyaEpZRjI3N3Yx?oc=5",
-      "headline": "Iran will counter economic pressure through trade, diplomacy: President Pezeshkian",
-      "evidenceSummary": "ریاست جمهوری release (16 Dec): Iran will counter economic pressure through trade, diplomacy: President Pezeshkian.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-16T08:00:00.000Z",
-      "reportedAt": "2026-12-16T08:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.289Z"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiZlQ4cmVmNVBfa0l0c1UxeGIzTFF5bEJsZmQwV2lMWGFoVVByZldqaFBuRmtwQlNGUnZaR1R1Vjl2eWlD?oc=5",
+      "headline": "President Pezeshkian commends Pope Leo XIV for anti-war stance",
+      "evidenceSummary": "ریاست جمهوری release (15 Dec): President Pezeshkian commends Pope Leo XIV for anti-war stance.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-15T11:35:39.000Z",
+      "reportedAt": "2026-12-15T11:35:39.000Z",
+      "verifiedAt": "2026-12-19T05:30:47.377Z"
     },
     {
       "id": "vip-tr",
@@ -616,14 +616,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 14 December (base: Presidential Complex (Beştepe)).",
       "nextScheduledText": "Next: Reported schedule (17 December) — Erdoğan set to visit İzmir, announce investment plans",
       "sourceType": "News",
-      "sourceName": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaG10VGc0cTduRlU3YkcxVHMzbVVGWmpiU0xRZUpGb2s5ZXhCSGRRT1BGcGRuaFFXRk40V1VzYjR1WDFuQ1VsSE5XQ3RkcjVOeTB1OXlGaEc5SXdwbmdaQzFWZUp2QTNzM2NoQlNObVI5TWRjbFZEMG5ZY09HdzJfai10eVQ0bGdtMERqdWFVRXlsck5nSWVJMmFWMkxta2c4eFU3ODVUNXlmRFg4WmEwS3V3VEtjSHYw0gG-AUFVX3lxTFA3VURLRmlxeWx3TGxHOHcyQm9FTTl2c3U3R2JtZUNPY0N1WnZmaXZwQkZvWEVwV1IyRWxpSng0WDFuNnFaWTdaV0ZUTkUwSFg4bEgxUjlkdE83dXdYcXF4WDRUY1BSeHJNRU5ybm5kZ1A1MGFKNXlyVEFFUF9heE9jQnpTRzFQRTFTcy0yeGVZOGJPWENHUDhxVjV0bUR4NFlVamRHV0gzNk1BZjZfVlNyU09uNkY1V01ldzZ1RXc?oc=5",
-      "headline": "Trump meets with Erdoğan, Lâm, Modi on sidelines of G20",
-      "evidenceSummary": "The Hill report (14 Dec): Trump meets with Erdoğan, Lâm, Modi on sidelines of G20.",
+      "sourceName": "Hürriyet Daily News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWItbHdzbkJGT040c2ZVMUhhcC1qYW1Uc2FIa3czRGt1Q1dKLVFTbUFfN2dpdjBkbE85RkdQTTRvNmloNnNOWFFVdXRzUWtQLXE1Tndac0N5ZVpuU1lvV3lZM0c5YVNfU0U0Sjc4NmdST2w0aDZKRU5tb3hFTFFZY0NDMGZJTW1LWmx4cEpReHNUOE94SDhJbDQ4c2dxMFFMdnIydg?oc=5",
+      "headline": "Erdoğan urges EU over ‘Made in Europe’ row",
+      "evidenceSummary": "Hürriyet Daily News report (14 Dec): Erdoğan urges EU over ‘Made in Europe’ row.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-14T18:51:00.000Z",
-      "reportedAt": "2026-12-14T18:51:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.337Z"
+      "confirmedAt": "2026-12-14T16:52:00.000Z",
+      "reportedAt": "2026-12-14T16:52:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:47.385Z"
     },
     {
       "id": "vip-br",
@@ -647,14 +647,14 @@
       "lastSeenText": "Last seen in talks in Beijing, China on 16 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "中华人民共和国外交部",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQ1hUSVRuMk1ZdkpNb2NZcWx6MHY4TEY5R21RWklsUWRJSW44UW9jTTJDZWR4aXlySTl0eEF6VGItX3RnZHEyc2RYWk9NTkxWS19BSjZkdjZic0pHN3RqcUdsVjFGcjdIRWpURmNBOGNLWk9rVHc?oc=5",
+      "sourceName": "中华人民共和国驻美利坚合众国大使馆",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZY3U3TndkZzNPQnNxWlFNYTZrb3I3eU5Vd2pnNVNGTWpGanRrZGxzMHV3c1Z6MkR4TUN6ckhYZHZSRnV1X3B2cmN3Vk5KOGZzZGNMNmNKWGljR3h5SXZYdEJkeFU5bnJTdDZ3SUV4Q3Zwd1RMT3F5ODZR?oc=5",
       "headline": "Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva",
-      "evidenceSummary": "中华人民共和国外交部 release (16 Dec): Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva.",
+      "evidenceSummary": "中华人民共和国驻美利坚合众国大使馆 release (16 Dec): Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-16T02:56:00.000Z",
-      "reportedAt": "2026-12-16T02:56:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.383Z"
+      "confirmedAt": "2026-12-16T02:45:00.000Z",
+      "reportedAt": "2026-12-16T02:45:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:47.392Z"
     },
     {
       "id": "vip-mx",
@@ -675,17 +675,17 @@
       "locationMode": "verified_in_capital",
       "lat": 19.4326,
       "lon": -99.131,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Palacio Nacional).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 13 December (base: Palacio Nacional).",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3F5UDQwem5XZ0RTN1JnVEp3UFhJY0lYclF4VUJKa0E5QU5makl2TnloSEFDbVZQRmtvRjJNRkNSc1JmNTA2Q0c2ZGFYLXR2NUwzRWx5T3pGejFhTjJWMkdfaUhQcFFZTVVqeXNPbUFUMDZ2SjNEcnlLdHVRNUdJaVhVZTFPZHVCdm1FNHJvaFNLaDhMa0kyeW1n?oc=5",
-      "headline": "Mexico’s Sheinbaum responds to Trump’s ballet dancer remarks at G20",
-      "evidenceSummary": "CNN report (16 Dec): Mexico’s Sheinbaum responds to Trump’s ballet dancer remarks at G20.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-16T09:38:00.000Z",
-      "reportedAt": "2026-12-16T09:38:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.390Z"
+      "sourceType": "Official",
+      "sourceName": "Gob MX",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTZlRV9JMkFHVmJxdzdkenM4a2NoYk1NSjB0Ql8xazhJNnJJS0kycWFzOFY5ZUFMSzBaN1NpZnN1T2NFY1JXTXpyeXRUMzgzOUI3VkMyTTdJNTE3bXhzYlRzdmV6Ti05MUoxN1dudC13ZEt4cFRkV2JUOUFycXkwdzZyMXR3aUdQY2s4R1BWQUhFOFlQT0RtYWxKOW9aUUJTeXFFUkVHYVZ5WldrU084TFQxNGV5ZGkzS2ttclhwck0xdHdDSXFwNw?oc=5",
+      "headline": "President Claudia Sheinbaum to Bring Mexico's Agenda for Economic Growth with Well-Being to the G20",
+      "evidenceSummary": "Gob MX release (13 Dec): President Claudia Sheinbaum to Bring Mexico's Agenda for Economic Growth with Well-Being to the G20.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-13T18:56:47.000Z",
+      "reportedAt": "2026-12-13T18:56:47.000Z",
+      "verifiedAt": "2026-12-19T05:30:47.405Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.394Z"
+      "verifiedAt": "2026-12-19T05:30:47.472Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:49.456Z",
-      "verifiedAt": "2026-12-18T20:23:49.456Z"
+      "reportedAt": "2026-12-19T05:30:47.485Z",
+      "verifiedAt": "2026-12-19T05:30:47.485Z"
     },
     {
       "id": "vip-co",
@@ -764,21 +764,21 @@
       "cityCountry": "Bogotá, Colombia",
       "displayLocation": "Casa de Nariño, Bogotá, Colombia",
       "locationName": "Casa de Nariño, Bogotá, Colombia",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 4.5981,
       "lon": -74.0758,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: Casa de Nariño).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "presidencia.gov.co",
-      "sourceUrl": "https://www.presidencia.gov.co/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "sourceType": "News",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkczTXNRa0J4ME11Wi1KcDZRdjVGRVNJNHc2SWlMSndtVGdjbnJmRlVIajViejluQ0RwWDhGT0tQVk45VDFOSG1DbU1GMUtTMW04OGJGeEJwajVqMTltRHRzV2w3VDllWjM5Z3llWXZwVklnU0NpM3V6NjQ3clVrN19IakhGMzJU?oc=5",
+      "headline": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
+      "evidenceSummary": "Yahoo report (15 Dec): Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:49.805Z",
-      "verifiedAt": "2026-12-18T20:23:49.805Z"
+      "confirmedAt": "2026-12-15T10:08:40.000Z",
+      "reportedAt": "2026-12-15T10:08:40.000Z",
+      "verifiedAt": "2026-12-19T05:30:47.805Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T11:26:49.000Z",
       "reportedAt": "2026-12-18T11:26:49.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.844Z"
+      "verifiedAt": "2026-12-19T05:30:47.833Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T17:08:58.000Z",
       "reportedAt": "2026-12-18T17:08:58.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.855Z"
+      "verifiedAt": "2026-12-19T05:30:47.850Z"
     },
     {
       "id": "vip-eg",
@@ -853,25 +853,25 @@
       "country": "Egypt",
       "countryCode": "eg",
       "seatVenue": "Al-Ittihadiya Palace",
-      "venueName": null,
-      "cityCountry": "Miami, USA",
-      "displayLocation": "Miami, USA",
-      "locationName": "Miami, USA",
-      "locationPrecision": "city",
-      "locationMode": "verified_travel",
-      "lat": 25.7617,
-      "lon": -80.1918,
-      "lastSeenText": "Last seen in talks in Miami, USA on 14 December; city-level location (event time unspecified).",
+      "venueName": "Al-Ittihadiya Palace",
+      "cityCountry": "Cairo, Egypt",
+      "displayLocation": "Al-Ittihadiya Palace, Cairo, Egypt",
+      "locationName": "Al-Ittihadiya Palace, Cairo, Egypt",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
+      "lat": 30.0444,
+      "lon": 31.2357,
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: Al-Ittihadiya Palace).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "الموقع الرسمي لرئاسة الجمهورية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU2dvQm1HSy1ncDZIZXFza2E5enRHTDNQd1l4R0tKSHlUOF9QNkZxUjYxSFVjTzVkYzlYWk8teGZuLVpzaWlsTXliVmdwUThUcDR5NFJod0R6ZTZRSWItd1FVSWx6THJySTYzSTdoamMxcjJITU1EdFZfX01iQlpJZTIyYk4wR3Z5NnN3b3VMVVQ1MmNyXzNUSms3TVY4UFVWclRlbm5TMTVnZ2Q4aHlNM1JjUzF1Vm0xMmVJbnRQMGMzOEdoR0lHSFlkemE5RXZUY1plLW1mV2d1MXJtTmhWU2hMWmVQajNYenhMZlhIWUE4T0xyWENrMkstX2lPYTRkQlhoeQ?oc=5",
-      "headline": "President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida",
-      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (14 Dec): President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUFNLQVNuYm9ja2UzUTNRU29hNkFtdzFEWDBQaGxWcjZqVE9uSmp2UmcxLUdtMHYySTVSLTJrMW5ReXZJTVR3Sm9raUs5Rzc5ZWJaY01OS3pfaDhXQzhLaUtWb3BIejhUM09qazFJLVdwSFNqOU1SSkdINVpJZ2I2QVlaOGR5bGVCekVVNVoxYXlxQnRkZWtnT3FmUDEyMVlSc2lhanZFdHZ3bHFxTEtHejlNUWFoOHZIWnlWZEMxVEJNNFUwOE55TTFyZlJfRkNGVUhSVjJJcWlLanBfVFJVRmFKNjVhZmpmNkVEZzRBNGhkZ3JzWmNFYjQ4bXRKc3JkdHc?oc=5",
+      "headline": "President El-Sisi Inquires About the Health of Captain El-Khatib",
+      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (17 Dec): President El-Sisi Inquires About the Health of Captain El-Khatib.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-14T18:46:00.000Z",
-      "reportedAt": "2026-12-14T18:46:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.881Z"
+      "confirmedAt": "2026-12-17T07:52:00.000Z",
+      "reportedAt": "2026-12-17T07:52:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:47.852Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.919Z"
+      "verifiedAt": "2026-12-19T05:30:47.930Z"
     },
     {
       "id": "vip-et",
@@ -930,10 +930,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XT1NBZzNMU0JsNDhla1lrdkpkTS1mVmd2Ty12SVJjVHAtTzd6dHVSd0VtZ3ZzVW9zanhNSmZ1cDVYRVk1VUVvZEZlMDZ0MUF5dFpON0pXSEdlUnBtTnZjN0VmN3duenduWWJMeGFCOHJ6cnVYVmc?oc=5",
       "headline": "Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi",
       "evidenceSummary": "Digital Ethiopia 2030 release (16 Dec): Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-18T20:23:49.970Z"
+      "verifiedAt": "2026-12-19T05:30:47.992Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-18T20:23:50.310Z"
+      "verifiedAt": "2026-12-19T05:30:48.323Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:50.335Z",
-      "verifiedAt": "2026-12-18T20:23:50.335Z"
+      "reportedAt": "2026-12-19T05:30:48.335Z",
+      "verifiedAt": "2026-12-19T05:30:48.335Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:50.357Z",
-      "verifiedAt": "2026-12-18T20:23:50.357Z"
+      "reportedAt": "2026-12-19T05:30:48.344Z",
+      "verifiedAt": "2026-12-19T05:30:48.344Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:50.399Z",
-      "verifiedAt": "2026-12-18T20:23:50.399Z"
+      "reportedAt": "2026-12-19T05:30:48.389Z",
+      "verifiedAt": "2026-12-19T05:30:48.389Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-18T20:23:50.425Z"
+      "verifiedAt": "2026-12-19T05:30:48.410Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:50.525Z",
-      "verifiedAt": "2026-12-18T20:23:50.525Z"
+      "reportedAt": "2026-12-19T05:30:48.536Z",
+      "verifiedAt": "2026-12-19T05:30:48.536Z"
     },
     {
       "id": "vip-th",
@@ -1140,17 +1140,17 @@
       "locationMode": "verified_in_capital",
       "lat": 13.7563,
       "lon": 100.5018,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Government House).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Government House).",
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "Bangkok Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXRVTm5hejJTQXJMQ01DaGJBenVJdFNqM05hanZqdEhqUnJPSjdhbV8wV2JCYjNNNTBlV2doN2hZNmdYamQxdTdkSTByT3pOeFNtYl9QTExYeG1GQWJvVmlGQkwzSTVFdG9wT3BqeUR0Tm0wRUN1d1NlN1B6cEpNSzVwOE1ZUGhRbFpSU0kzOXRVb1px?oc=5",
-      "headline": "Anutin faces battles beyond parliament",
-      "evidenceSummary": "Bangkok Post report (16 Dec): Anutin faces battles beyond parliament.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGJpUElLZFJrYXZyUkZobldHaVdMV1loVHU1dFF5MENBMVVaX3ZMc3lEQTZxMlRRT0ZUa3BoN1J5eG9KblllZGx0WFdUSU9hOGFpOVEzVkNVaDZJMVBWa2M1QXdSYzFqeHlYdzNlT1dGRk1IVHZWVG5tbjJNNFlhTVVDM3Zib2pDXzctc09lZHY2cUdj?oc=5",
+      "headline": "Anutin says renegade MPs 'are welcome'",
+      "evidenceSummary": "Bangkok Post report (18 Dec): Anutin says renegade MPs 'are welcome'.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-16T18:00:00.000Z",
-      "reportedAt": "2026-12-16T18:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:50.732Z"
+      "confirmedAt": "2026-12-18T22:09:00.000Z",
+      "reportedAt": "2026-12-18T22:09:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:48.724Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:50.804Z",
-      "verifiedAt": "2026-12-18T20:23:50.804Z"
+      "reportedAt": "2026-12-19T05:30:48.838Z",
+      "verifiedAt": "2026-12-19T05:30:48.838Z"
     },
     {
       "id": "vip-bd",
@@ -1212,7 +1212,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:29:46.000Z",
       "reportedAt": "2026-12-17T17:29:46.000Z",
-      "verifiedAt": "2026-12-18T20:23:50.855Z"
+      "verifiedAt": "2026-12-19T05:30:48.845Z"
     }
   ]
 }

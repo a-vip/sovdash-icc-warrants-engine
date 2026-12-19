@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:23:53.371Z",
+  "updatedAt": "2026-12-19T05:30:51.402Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
   "confirmedCount": 14,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T12:36:22.000Z",
       "reportedAt": "2026-12-17T12:36:22.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.372Z"
+      "verifiedAt": "2026-12-19T05:30:49.388Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T14:00:55.000Z",
       "reportedAt": "2026-12-15T14:00:55.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.372Z"
+      "verifiedAt": "2026-12-19T05:30:49.388Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T06:51:16.000Z",
       "reportedAt": "2026-12-17T06:51:16.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.372Z"
+      "verifiedAt": "2026-12-19T05:30:49.389Z"
     },
     {
       "id": "tech-musk",
@@ -125,9 +125,9 @@
       "headline": "Elon Musk says SpaceX and he will donate incremental shares monthly",
       "evidenceSummary": "Reuters report (18 Dec): Elon Musk says SpaceX and he will donate incremental shares monthly.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T02:41:17.000Z",
-      "reportedAt": "2026-12-18T02:41:17.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.372Z"
+      "confirmedAt": "2026-12-18T02:38:00.000Z",
+      "reportedAt": "2026-12-18T02:38:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:49.389Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:51.372Z",
-      "verifiedAt": "2026-12-18T20:23:51.372Z"
+      "reportedAt": "2026-12-19T05:30:49.389Z",
+      "verifiedAt": "2026-12-19T05:30:49.389Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:51.372Z",
-      "verifiedAt": "2026-12-18T20:23:51.372Z"
+      "reportedAt": "2026-12-19T05:30:49.389Z",
+      "verifiedAt": "2026-12-19T05:30:49.389Z"
     },
     {
       "id": "tech-nadella",
@@ -219,8 +219,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:51.800Z",
-      "verifiedAt": "2026-12-18T20:23:51.800Z"
+      "reportedAt": "2026-12-19T05:30:49.847Z",
+      "verifiedAt": "2026-12-19T05:30:49.847Z"
     },
     {
       "id": "tech-zuck",
@@ -245,13 +245,13 @@
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW9yT1l2cVRwZkNwZFZoblAwWmVoN1JNbWg1cjd2V2NwTTE1YS1seC14ZzEtWVpVNER6MG81ZGptc3dsWkduVTlqZUEySDBVV2lTaENHQzJiZTZWZGdiblpWQ0Vrc3lBek5jY2d1UjhhU211OWJIcFV6OVpqMUhhRVdYZnJRMmo3YXdoaVRBczlUNHhaQkpr?oc=5",
-      "headline": "Mark Zuckerberg announces the birth of his son and shares baby’s name",
-      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces the birth of his son and shares baby’s name.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEhHRTFFb0UzM2lUZjZmT01ZbGRtSDBwVzNMWDVYOGdxRXo1N0VhTmNsMFBsOGp6U2h0WXdudnBCaS15cW1FdmF5VjV2VDZ4R2dDQTJNa1RzSVdwV2tIVHV4OWtublZVbk02RXBGRFMyUmpvZlc0R2w3c3NoSFV4WjczODF2X3MxVkE5cWlHVmIyRVdJdld2ODJn?oc=5",
+      "headline": "Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person",
+      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T10:38:00.000Z",
-      "reportedAt": "2026-12-18T10:38:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.908Z"
+      "confirmedAt": "2026-12-18T10:05:00.000Z",
+      "reportedAt": "2026-12-18T10:05:00.000Z",
+      "verifiedAt": "2026-12-19T05:30:49.918Z"
     },
     {
       "id": "tech-cook",
@@ -282,7 +282,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T12:45:00.000Z",
       "reportedAt": "2026-12-15T12:45:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.920Z"
+      "verifiedAt": "2026-12-19T05:30:49.936Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:51.929Z",
-      "verifiedAt": "2026-12-18T20:23:51.929Z"
+      "reportedAt": "2026-12-19T05:30:49.947Z",
+      "verifiedAt": "2026-12-19T05:30:49.947Z"
     },
     {
       "id": "tech-ellison",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T17:12:31.000Z",
       "reportedAt": "2026-12-15T17:12:31.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.941Z"
+      "verifiedAt": "2026-12-19T05:30:49.951Z"
     },
     {
       "id": "tech-karp",
@@ -372,10 +372,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY05ZcVcxZ3lpOWVDZzhlWTBaYUJGSHBQX0lhTDVGc1JzS3pYMkd6ck5jbmpldXFIZm1oaEY5c1B2d2p0T21xcGJReTgxVlc5dGJaVTN4OXdwaDZuVE9sd3NtMnpCdG5sWWx3SExfLUhKRFdnbmZqS25fbDV4WGx6VVZvX1BoU3JzMzdtXzAzV3JWR0c0U3FJLVpremxqVXNOSmlOTVhFTUZWVFNBVnlCbDZjYjJCbmtlSWlpMzBadThjb1BPYjNHcEh3S3d1eFdoS2lvMDB5WEJfSG4yTUpsSWNwTjdUYkJOSDBDOGhjRGNRU3d2bzRJ?oc=5",
       "headline": "Palantir IR",
       "evidenceSummary": "Palantir Investor release (15 Dec): Palantir IR.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-15T22:29:13.000Z",
       "reportedAt": "2026-12-15T22:29:13.000Z",
-      "verifiedAt": "2026-12-18T20:23:51.978Z"
+      "verifiedAt": "2026-12-19T05:30:49.954Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.245Z",
-      "verifiedAt": "2026-12-18T20:23:52.245Z"
+      "reportedAt": "2026-12-19T05:30:50.243Z",
+      "verifiedAt": "2026-12-19T05:30:50.243Z"
     },
     {
       "id": "tech-luckey",
@@ -430,14 +430,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Anduril Costa Mesa HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Bloomberg.com",
+      "sourceName": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGt6Rk8wUlpEejQzV2l3eWRzR2JpNEhyRkN5YkMtd0Y1elJEQy1wWFFDdzFHUWVyOWdiN1hab09LQTdqNFI2bkR0VGx2YXI5UjM1OHZoU0xfaE1td2hXSHVkcGJGODBxazhYM0JFTmRJTFZJdUJudWdRRkNjZGZzeFVQSzk4RDlBY3RpMzFJc1pEYW1uSmNENGQyc2ZoNTZBdFYtdVNQUQ?oc=5",
       "headline": "Watch Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China",
-      "evidenceSummary": "Bloomberg.com report (16 Dec): Watch Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China.",
-      "confidence": "Medium",
+      "evidenceSummary": "Bloomberg report (16 Dec): Watch Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China.",
+      "confidence": "Low",
       "confirmedAt": "2026-12-16T00:00:00.000Z",
       "reportedAt": "2026-12-16T00:00:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:52.403Z"
+      "verifiedAt": "2026-12-19T05:30:50.382Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T18:27:54.000Z",
       "reportedAt": "2026-12-17T18:27:54.000Z",
-      "verifiedAt": "2026-12-18T20:23:52.410Z"
+      "verifiedAt": "2026-12-19T05:30:50.417Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T08:03:00.000Z",
       "reportedAt": "2026-12-15T08:03:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:52.452Z"
+      "verifiedAt": "2026-12-19T05:30:50.471Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.461Z",
-      "verifiedAt": "2026-12-18T20:23:52.461Z"
+      "reportedAt": "2026-12-19T05:30:50.476Z",
+      "verifiedAt": "2026-12-19T05:30:50.476Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T11:14:36.000Z",
       "reportedAt": "2026-12-18T11:14:36.000Z",
-      "verifiedAt": "2026-12-18T20:23:52.499Z"
+      "verifiedAt": "2026-12-19T05:30:50.530Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.678Z",
-      "verifiedAt": "2026-12-18T20:23:52.678Z"
+      "reportedAt": "2026-12-19T05:30:50.629Z",
+      "verifiedAt": "2026-12-19T05:30:50.629Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T02:33:33.000Z",
       "reportedAt": "2026-12-17T02:33:33.000Z",
-      "verifiedAt": "2026-12-18T20:23:52.779Z"
+      "verifiedAt": "2026-12-19T05:30:50.770Z"
     },
     {
       "id": "tech-fouquet",
@@ -651,10 +651,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTRGZENIaWNBQzRvWUtUUVcxcWN5WWJyUmdVTkI3RUNkMTJycGNERzRJOHQ3R0dUSUcyeHZsNGk2T3Y2d19xaU15TlVCTGpzdmo3aEFyV3llRDZJYi11ZUVOZFk4SjZkUzJhWUtXcVc5bGhyaTdpdEFYdkxIZTNKRmFZWDNraGswbUxQb3A4SXpHUHY0UW1uWFpR?oc=5",
       "headline": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
       "evidenceSummary": "Yahoo Finance report (16 Dec): ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-16T05:15:00.000Z",
       "reportedAt": "2026-12-16T05:15:00.000Z",
-      "verifiedAt": "2026-12-18T20:23:52.846Z"
+      "verifiedAt": "2026-12-19T05:30:50.802Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.925Z",
-      "verifiedAt": "2026-12-18T20:23:52.925Z"
+      "reportedAt": "2026-12-19T05:30:50.849Z",
+      "verifiedAt": "2026-12-19T05:30:50.849Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.960Z",
-      "verifiedAt": "2026-12-18T20:23:52.960Z"
+      "reportedAt": "2026-12-19T05:30:50.918Z",
+      "verifiedAt": "2026-12-19T05:30:50.918Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.973Z",
-      "verifiedAt": "2026-12-18T20:23:52.973Z"
+      "reportedAt": "2026-12-19T05:30:50.986Z",
+      "verifiedAt": "2026-12-19T05:30:50.986Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-18T20:23:52.998Z",
-      "verifiedAt": "2026-12-18T20:23:52.998Z"
+      "reportedAt": "2026-12-19T05:30:50.990Z",
+      "verifiedAt": "2026-12-19T05:30:50.990Z"
     }
   ]
 }
